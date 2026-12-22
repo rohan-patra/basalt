@@ -62,7 +62,7 @@ basalt test: TIER final: 4800 lookups: 49.1% VRAM, 0.0% second card, 19.2% bus c
 basalt test: TIER final: 1600 lookups: 25.5% VRAM, 0.0% second card, 26.5% bus copy, 48.0% CPU (file 0.0%); promoted 0, dropped 0, bus 50%/50%
 expert_tier_test: v8 3-class VRAM cache ok (vram=23068672 < 2class=25795584 < uniform=30081024)
 expert_tier_test: ok
-ram-policy-4070-v3-A-expert_tier_test exited:0:false
+ram-policy-5090-v3-A-expert_tier_test exited:0:false
 auto flags: resident 0.0 GB, pool-workers 2
 basalt generate: RAM floor 2.0 GiB of 11.9 GiB free
 basalt test: expert homes of 48 per layer: main card 0, second card 0, RAM 48, file 0; main card copies 8 (11685 MiB free as the tier opened)
@@ -123,7 +123,7 @@ basalt test: TIER final: 4800 lookups: 49.1% VRAM, 0.0% second card, 19.2% bus c
 basalt test: TIER final: 1600 lookups: 25.5% VRAM, 0.0% second card, 26.5% bus copy, 48.0% CPU (file 0.0%); promoted 0, dropped 0, bus 50%/50%
 expert_tier_test: v8 3-class VRAM cache ok (vram=23068672 < 2class=25795584 < uniform=30081024)
 expert_tier_test: ok
-ram-policy-4070-v3-B-expert_tier_test exited:0:false
+ram-policy-5090-v3-B-expert_tier_test exited:0:false
 auto flags: resident 1.8 GB, pool-workers 2
 basalt generate: RAM floor 2.0 GiB of 7.9 GiB free
 test: expert homes of 384 per layer: main card 24, second card 0, RAM 160, file 200; main card copies 0 (11685 MiB free as the tier opened)
@@ -764,7 +764,7 @@ test: RAM expert tier 2.3 GiB (224 of 384 experts per layer) loaded in 1.5 s
 seed=508 result cap=224 pattern=3 reads=686 gpu=6575 verified=875 blob=11059200 lookup_us=255.901
 test: TIER final: 15360 lookups: 53.5% VRAM, 0.0% second card, 0.0% bus copy, 46.5% CPU (file 4.9%); promoted 0, dropped 0, bus 50%/50%
 test: TIER final: 760 experts read into the RAM tier (unbuffered)
-ram-policy-4070-v3-A-large exited:0:false
+ram-policy-5090-v3-A-large exited:0:false
 auto flags: resident 1.8 GB, pool-workers 2
 basalt generate: RAM floor 2.0 GiB of 11.9 GiB free
 test: expert homes of 384 per layer: main card 24, second card 0, RAM 160, file 200; main card copies 0 (11685 MiB free as the tier opened)
@@ -1405,7 +1405,7 @@ test: RAM expert tier 2.3 GiB (224 of 384 experts per layer) loaded in 1.3 s
 seed=508 result cap=224 pattern=3 reads=686 gpu=6575 verified=875 blob=11059200 lookup_us=258.052
 test: TIER final: 15360 lookups: 53.5% VRAM, 0.0% second card, 0.0% bus copy, 46.5% CPU (file 4.9%); promoted 0, dropped 0, bus 50%/50%
 test: TIER final: 760 experts read into the RAM tier (unbuffered)
-ram-policy-4070-v3-B-large exited:0:false
+ram-policy-5090-v3-B-large exited:0:false
 auto flags: resident 1.8 GB, pool-workers 2
 basalt generate: RAM floor 2.0 GiB of 11.9 GiB free
 test: expert homes of 384 per layer: main card 24, second card 0, RAM 160, file 200; main card copies 0 (11685 MiB free as the tier opened)
@@ -2046,7 +2046,7 @@ test: RAM expert tier 2.3 GiB (224 of 384 experts per layer) loaded in 1.4 s
 test: TIER final: 15360 lookups: 53.5% VRAM, 0.0% second card, 0.0% bus copy, 46.5% CPU (file 4.9%); promoted 0, dropped 0, bus 50%/50%
 test: TIER final: 760 experts read into the RAM tier (unbuffered)
 seed=508 result cap=224 pattern=3 reads=686 gpu=6575 verified=875 blob=11059200 lookup_us=256.559
-ram-policy-4070-v3-B-large exited:0:false
+ram-policy-5090-v3-B-large exited:0:false
 auto flags: resident 1.8 GB, pool-workers 2
 basalt generate: RAM floor 2.0 GiB of 11.9 GiB free
 test: expert homes of 384 per layer: main card 24, second card 0, RAM 160, file 200; main card copies 0 (11685 MiB free as the tier opened)
@@ -2687,5 +2687,5 @@ test: RAM expert tier 2.3 GiB (224 of 384 experts per layer) loaded in 1.3 s
 seed=508 result cap=224 pattern=3 reads=686 gpu=6575 verified=875 blob=11059200 lookup_us=259.461
 test: TIER final: 15360 lookups: 53.5% VRAM, 0.0% second card, 0.0% bus copy, 46.5% CPU (file 4.9%); promoted 0, dropped 0, bus 50%/50%
 test: TIER final: 760 experts read into the RAM tier (unbuffered)
-ram-policy-4070-v3-A-large exited:0:false
+ram-policy-5090-v3-A-large exited:0:false
 done; no host swap-out

@@ -2,7 +2,7 @@ from pathlib import Path
 import re,statistics as st
 s=Path('adaptive.log').read_text()
 assert s.endswith('done; no host swap-out\n') and s.count('expert_tier_test: ok')==2
-assert re.findall(r'ram-policy-4070-v3-([AB])-large exited:0:false',s)==list('ABBA')
+assert re.findall(r'ram-policy-5090-v3-([AB])-large exited:0:false',s)==list('ABBA')
 assert s.count('experts read into the RAM tier (unbuffered)')==256
 rows=re.findall(r'seed=(\d+) result cap=(\d+) pattern=(\d+) reads=(\d+) gpu=(\d+) verified=(\d+) blob=(\d+) lookup_us=([\d.]+)',s)
 assert len(rows)==256

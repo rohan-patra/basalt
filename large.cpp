@@ -14,7 +14,7 @@ using namespace basalt;
 #define REQUIRE(x) do {if(!(x)){fprintf(stderr,"check line %d: %s\n",__LINE__,err.c_str());exit(1);}}while(0)
 int main(){
  std::string err;int count=0;cudaDeviceProp prop{};
- REQUIRE(cudaGetDeviceCount(&count)==cudaSuccess&&count==1&&cudaGetDeviceProperties(&prop,0)==cudaSuccess&&std::string(prop.name)=="NVIDIA GeForce RTX 4070 SUPER");
+ REQUIRE(cudaGetDeviceCount(&count)==cudaSuccess&&count==1&&cudaGetDeviceProperties(&prop,0)==cudaSuccess&&std::string(prop.name)=="NVIDIA GeForce RTX 5090");
  constexpr int N=384,K=6,L=1,D=2560,G=24;const auto layout=kernels::native_expert_layout(12,12,D,D);uint64_t bytes=layout.bytes;
  const std::string path="/work/large.bin";
  std::vector<uint8_t> data(bytes),back(bytes);std::mt19937 contents(100);
