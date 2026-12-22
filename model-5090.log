@@ -1,0 +1,37 @@
+device: NVIDIA GeForce RTX 5090
+power_limit_w: 475
+cuda: 13.3
+baseline: main e32af24e3 + d9b816143 refill ordering
+candidate: baseline + 8ab476952 (current branch eab3ab325)
+flags: --gpu 0 --max-context 2048 --max-running 1 --spec 0 --diag-tier-frozen --diag-tier-ram 160 --diag-tier-vram 24 --conversation-cache-mib 0 --prompt-cache 0 --pool-workers 15 --reproducible
+placement per layer: 24 GPU, 160 RAM, 328 file; identical all arms
+cache: prompt and conversation cache disabled; unbuffered expert reads into RAM
+workload: stable (288 greedy tokens per arm)
+repeat=1 arm=A tokens=288 matched=288 decode_ms=7622.1 reads=17084
+repeat=1 arm=B tokens=288 matched=288 decode_ms=7497.7 reads=16138
+repeat=1 arm=B tokens=288 matched=288 decode_ms=7497.5 reads=16138
+repeat=1 arm=A tokens=288 matched=288 decode_ms=7622.3 reads=17084
+repeat=2 arm=A tokens=288 matched=288 decode_ms=7622.1 reads=17084
+repeat=2 arm=B tokens=288 matched=288 decode_ms=7497.7 reads=16138
+repeat=2 arm=B tokens=288 matched=288 decode_ms=7497.5 reads=16138
+repeat=2 arm=A tokens=288 matched=288 decode_ms=7622.3 reads=17084
+repeat=3 arm=A tokens=288 matched=288 decode_ms=7622.1 reads=17084
+repeat=3 arm=B tokens=288 matched=288 decode_ms=7497.7 reads=16138
+repeat=3 arm=B tokens=288 matched=288 decode_ms=7497.5 reads=16138
+repeat=3 arm=A tokens=288 matched=288 decode_ms=7622.3 reads=17084
+summary stable: reads_A=17084 reads_B=16138 decode_A_ms=7622.20 decode_B_ms=7497.60
+workload: burst (288 greedy tokens per arm)
+repeat=1 arm=A tokens=288 matched=288 decode_ms=8075.8 reads=17820
+repeat=1 arm=B tokens=288 matched=288 decode_ms=7806.4 reads=16296
+repeat=1 arm=B tokens=288 matched=288 decode_ms=7806.6 reads=16296
+repeat=1 arm=A tokens=288 matched=288 decode_ms=8076.0 reads=17820
+repeat=2 arm=A tokens=288 matched=288 decode_ms=8075.8 reads=17820
+repeat=2 arm=B tokens=288 matched=288 decode_ms=7806.4 reads=16296
+repeat=2 arm=B tokens=288 matched=288 decode_ms=7806.6 reads=16296
+repeat=2 arm=A tokens=288 matched=288 decode_ms=8076.0 reads=17820
+repeat=3 arm=A tokens=288 matched=288 decode_ms=8075.8 reads=17820
+repeat=3 arm=B tokens=288 matched=288 decode_ms=7806.4 reads=16296
+repeat=3 arm=B tokens=288 matched=288 decode_ms=7806.6 reads=16296
+repeat=3 arm=A tokens=288 matched=288 decode_ms=8076.0 reads=17820
+summary burst: reads_A=17820 reads_B=16296 decode_A_ms=8075.90 decode_B_ms=7806.50
+final: model outputs identical across arms and repeats: 576/576 tokens on these two workloads
