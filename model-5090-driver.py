@@ -9,6 +9,7 @@ against the expected greedy output for that prompt, and records startup,
 prompt, and decode time separately.
 """
 import argparse
+import datetime
 import hashlib
 import json
 import os
@@ -88,8 +89,13 @@ def one_request(proc, out, prompt_ids, expected_ids, max_new):
             return cmd, actual, done
         elif line.startswith("ERR "):
             raise RuntimeError(line)
-        elif line.startswith("INFO ") or line.startswith("STATS"):
+        elif line.startswith("REUSED ") or line.startswith("INFO ") or line.startswith("STATS"):
             continue
+
+
+def utc_now():
+    now = datetime.datetime.now(datetime.timezone.utc)
+    return now.strftime("%Y-%m-%dT%H:%M:%S.") + f"{now.microsecond // 1000:03d}Z"
 
 
 def run(args):
@@ -98,6 +104,7 @@ def run(args):
     startup_info = []
     request_records = []
     token_records = []
+    utc_start = utc_now()
     t0 = time.monotonic()
     command = [BIN[args.arm], "--model", MODEL] + COMMON
     proc = subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
@@ -138,6 +145,7 @@ def run(args):
         proc.stdin.write(b"QUIT\n")
         proc.stdin.close()
         proc.wait(timeout=120)
+        utc_end = utc_now()
         out.write(b"")  # stdout stream is copied as read; no bytes are edited
     for rec in token_records:
         with open(args.token_comparison, "a") as tf:
@@ -145,7 +153,8 @@ def run(args):
     summary = {
         "run_id": args.run_id, "workload": args.workload, "round": args.round,
         "slot": args.slot, "arm": args.arm, "pid": proc.pid, "exit": proc.returncode,
-        "command": " ".join(command), "startup_ms": startup_ms,
+        "command": " ".join(command), "utc_start": utc_start, "utc_end": utc_end,
+        "startup_ms": startup_ms,
         "prompt_ms": round(sum(r["prompt_ms"] for r in request_records), 3),
         "decode_ms": round(sum(r["decode_ms"] for r in request_records), 3),
         "generated_tokens": sum(r["generated"] for r in request_records),
@@ -153,6 +162,9 @@ def run(args):
         "placement": placement, "unbuffered_reads": sum(r["file_blobs"] for r in request_records),
         "requests": request_records, "transcript": args.transcript,
     }
+    with open(args.summary_log, "a") as lf:
+        lf.write(json.dumps(summary, separators=(",", ":")) + "\n")
+        lf.flush()
     print(json.dumps(summary, separators=(",", ":")))
     return 0 if proc.returncode == 0 and summary["matched_tokens"] == summary["generated_tokens"] else 1
 
@@ -167,6 +179,7 @@ def main():
     p.add_argument("--cases", required=True)
     p.add_argument("--transcript", required=True)
     p.add_argument("--token-comparison", required=True)
+    p.add_argument("--summary-log", required=True)
     p.add_argument("--max-new", type=int, default=96)
     raise SystemExit(run(p.parse_args()))
 

@@ -1,9 +1,10 @@
 INFO logit_bias=131072 context=2048 spec=0 mtp_max=0 lookup=0 engine=0.10.0
 INFO eos_ids=2
 INFO text_prompt=1
-INFO commit=e32af24e3
-INFO quant=mxfp4 gpus=0000:01:00.0 expert_slots=24 expert_slots_primary=24 ram_experts_mib=17920 kv=fp8 spill_experts=9184 spill_total=14336 spill_bytes=38520487936 media_cache=1
+INFO commit=3033a4906c
+INFO quant=mxfp4 gpus=0000:01:00.0 expert_slots=672 expert_slots_primary=672 ram_experts_mib=18032 kv=fp8 spill_experts=9184 spill_total=14336 spill_bytes=38520524672 media_cache=1
 READY 2048 stop
+REUSED 0
 T 70765
 T 81766
 T 79150
@@ -100,7 +101,8 @@ T 81655
 T 39527
 T 68278
 T 16887
-DONE 96 16 208.7 2551.4 length 0 0 0 7400 26880 0 5730 0.0 16 0 96 208.7
+DONE 96 16 231.8 2547.6 length 0 0 0 7400 26880 0 5730 0.0 16 0 96 231.8
+REUSED 0
 T 37699
 T 80104
 T 37813
@@ -197,7 +199,8 @@ T 11796
 T 119675
 T 61826
 T 106513
-DONE 96 16 223.2 2531.9 length 0 0 0 7400 26880 0 5680 0.0 16 0 96 223.2
+DONE 96 16 300.7 2548.8 length 0 0 0 7400 26880 0 5680 0.0 16 0 96 300.7
+REUSED 0
 T 43588
 T 119300
 T 35315
@@ -294,4 +297,4 @@ T 31876
 T 110955
 T 78012
 T 9379
-DONE 96 16 198.2 2534.6 length 0 0 0 7400 26880 0 5674 0.0 16 0 96 198.2
+DONE 96 16 262.9 2543.8 length 0 0 0 7400 26880 0 5674 0.0 16 0 96 262.9
