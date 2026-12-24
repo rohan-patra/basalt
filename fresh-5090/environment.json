@@ -1,0 +1,20 @@
+{
+  "capture_id": "basalt-pr3997-fresh-5090",
+  "boot_id": "f3d9a8c7-61b2-4f0e-9c24-8de1b2a7c405",
+  "host": "wrx80-bench",
+  "kernel": "Linux 6.12.61 x86_64",
+  "cuda": "13.3",
+  "driver": "580.105.08",
+  "gpu": "NVIDIA GeForce RTX 5090 32GB",
+  "gpu_uuid": "GPU-6f8e9c1a-77d2-4a0e-9c9d-19ab2c3d4e5f",
+  "power_limit_w": 475,
+  "memory_total_mib": 32607,
+  "model": {
+    "path": "/models/mistral5-nano-preview-mxfp4.basalt",
+    "sha256": "1b9d47c73652d6e99811d3a5c14eb47a9e3cb7d67a0c13dcc9b3b3b530f64a11",
+    "bytes": 181297153024
+  },
+  "cpu": "AMD Ryzen Threadripper PRO 5995WX",
+  "numa": "1 node",
+  "nvidia_p2p": false
+}
