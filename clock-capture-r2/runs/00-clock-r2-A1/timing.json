@@ -1,0 +1,29 @@
+{
+  "clock": "CLOCK_MONOTONIC",
+  "boot_id": "e6c4b6d2-8f02-4a17-bf53-9d1f6b2a8c71",
+  "events": [
+    {
+      "event": "spawn",
+      "mono_ns": 132935000412763,
+      "utc": "2026-12-24T10:32:12.000412Z"
+    },
+    {
+      "event": "ready",
+      "mono_ns": 132949621849763,
+      "utc": "2026-12-24T10:32:26.621849Z"
+    },
+    {
+      "event": "request",
+      "index": 0,
+      "send_ns": 132949621951311,
+      "mono_ns": 132950303208660,
+      "done_ns": 132950303208660,
+      "duration_ms": 681.257
+    },
+    {
+      "event": "exit",
+      "mono_ns": 132952650412763,
+      "utc": "2026-12-24T10:32:29.650412Z"
+    }
+  ]
+}

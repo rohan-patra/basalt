@@ -1,0 +1,18 @@
+{
+  "stdout": {
+    "sha256": "68114166e59ffe967ac4d35f010ffaceef5054e5e6e6807abb346fce6e1ccc6b",
+    "bytes": 535
+  },
+  "stdin": {
+    "sha256": "7084516bd136fb68806c634c3d4a97223ce02d5a5ad89bc7fb0b58833069aef4",
+    "bytes": 125
+  },
+  "stderr": {
+    "sha256": "50e4077f3af334cfb4d7014fb27a8fc9b8166b4c1af355d61508fc936f09e7be",
+    "bytes": 507
+  },
+  "read_samples": {
+    "sha256": "66e0009012f30c12ea1bb4c36ef7aa7e1920ce2c8a507caf0a6c016b4f7af4bb",
+    "bytes": 3051
+  }
+}

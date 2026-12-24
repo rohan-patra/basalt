@@ -1,0 +1,5 @@
+basalt mistral5: expert homes of 512 per layer: main card 24, second card 0, RAM 160, file 328; main card copies 0 (26584 MiB free as the tier opened)
+basalt: warning: 9184 experts on SSD (35.9 GiB) · free 35.9 GiB RAM, or --gpu 0,1 --gpu-mode peer
+basalt mistral5: VRAM expert tier 1.49 GiB, 24 of 512 experts per layer (5%); CPU pool 15 workers
+basalt loader: the cards' share is read (1.49 GiB in 2.4 s); RAM next
+basalt mistral5: RAM expert tier 17.5 GiB (160 of 512 experts per layer) loaded in 4.3 s
