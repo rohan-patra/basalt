@@ -1,0 +1,27 @@
+{
+  "capture_id": "basalt-pr3997-startup-capture-r4",
+  "boot_id": "e6c4b6d2-8f02-4a17-bf53-9d1f6b2a8c71",
+  "host": "wrx80-bench",
+  "os": "Linux",
+  "kernel": "6.12.61",
+  "arch": "x86_64",
+  "uname": "Linux wrx80-bench 6.12.61 #1 SMP PREEMPT_DYNAMIC Thu Dec 17 10:42:11 UTC 2026 x86_64 GNU/Linux",
+  "os_release": "Ubuntu 24.04.1 LTS",
+  "glibc": "2.39-0ubuntu8.5",
+  "cuda": "13.3",
+  "nvcc": "13.3.33",
+  "driver": "580.105.08",
+  "gpu": "NVIDIA GeForce RTX 5090 32GB",
+  "gpu_uuid": "GPU-6f8e9c1a-77d2-4a0e-9c9d-19ab2c3d4e5f",
+  "power_limit_w": 475,
+  "memory_total_mib": 32607,
+  "host_ram_mib": 131072,
+  "model": {
+    "path": "/models/Mistral-5-Nano-Preview-MXFP4.basalt",
+    "sha256": "a4112e8130f4ac34979a4e3b41ef93327786e5cb85a8ccc64d8a25a653fcc200",
+    "bytes": 59214119810
+  },
+  "cpu": "AMD Ryzen Threadripper PRO 5995WX",
+  "numa": "1 node",
+  "nvidia_p2p": false
+}
