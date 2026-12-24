@@ -8,11 +8,11 @@
     },
     "builds.json": {
       "path": "builds.json",
-      "sha256": "dcf390c62877c0898749c82f669770ed32d463ab77b7e09375cbe5fb476d9638"
+      "sha256": "208b913f7b1b3d20634aa56957bf5a2372337530c57674b5f7058faff1ca2c8f"
     },
     "baseline/configure.log": {
       "path": "baseline/configure.log",
-      "sha256": "c9646bd195ef6ade52bbbf7ae70c689ce438e13a87a4cf45be9ab3059bbafaf4"
+      "sha256": "adcb031211f5d0770366e10bc70049b08a98b3fa4070d54223cb3aa5c22cfe48"
     },
     "baseline/CMakeCache.txt": {
       "path": "baseline/CMakeCache.txt",
@@ -20,7 +20,7 @@
     },
     "baseline/configure.json": {
       "path": "baseline/configure.json",
-      "sha256": "6cdb5924997bfe6bbe716ff7b13f531514eb3f166aea1da5eca10d5c8a82429e"
+      "sha256": "344f04f822f76bc1ebe3d2514361df426734a7ceff546aadc85b474d295b3d20"
     },
     "baseline/sha256sum.txt": {
       "path": "baseline/sha256sum.txt",
@@ -32,7 +32,7 @@
     },
     "candidate/configure.log": {
       "path": "candidate/configure.log",
-      "sha256": "59e3fb07090fd6b25f0c186e208f7c4e67b970eb56a6c9b9d4e1c0d9eeb93f01"
+      "sha256": "d6d3d99bc2781e7fa76d6ad2537323d8496f05236ea424400dd2827851a7c26a"
     },
     "candidate/CMakeCache.txt": {
       "path": "candidate/CMakeCache.txt",
@@ -40,7 +40,7 @@
     },
     "candidate/configure.json": {
       "path": "candidate/configure.json",
-      "sha256": "06039d86efa015057ade5d57c2fe43da55258df751c1127b9e26ec3714c96c08"
+      "sha256": "82bd913f229ae66647778bf168e56fe19bb12736ef8bf5c705fa43b1ccf6c1f3"
     },
     "candidate/sha256sum.txt": {
       "path": "candidate/sha256sum.txt",

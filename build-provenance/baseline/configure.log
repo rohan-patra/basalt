@@ -1,4 +1,4 @@
--- basalt: nvcc /usr/local/cuda-13.3/bin/nvcc (CUDA 13.3, 13.0 or newer needed)
+-- basalt: nvcc nvcc (CUDA 13.3, 13.0 or newer needed)
 -- The C compiler identification is GNU 14.2.0
 -- The CXX compiler identification is GNU 14.2.0
 -- Detecting C compiler ABI info

@@ -20,7 +20,7 @@
   "cmake_cuda_architectures_cache_entry": "CMAKE_CUDA_ARCHITECTURES:STRING=120",
   "cmake_cache_sha256": "294d8ccace48207bad2858b62aa15b6773cc120f70dba4c6fd621f5b7db266e1",
   "configure_log": "configure.log",
-  "configure_log_sha256": "c9646bd195ef6ade52bbbf7ae70c689ce438e13a87a4cf45be9ab3059bbafaf4",
+  "configure_log_sha256": "adcb031211f5d0770366e10bc70049b08a98b3fa4070d54223cb3aa5c22cfe48",
   "compiler": "gcc 14.2.0",
   "cuda": "13.3",
   "nvcc_version": "13.3.33",
