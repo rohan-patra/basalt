@@ -1,4 +1,4 @@
-INFO logit_bias=131072 context=2048 spec=0 mtp_max=0 lookup=0 engine=0.10.0
+INFO logit_bias=131072 context=2048 spec=0 mtp_max=0 lookup=0 engine=0.11.0
 INFO eos_ids=2
 INFO text_prompt=1
 INFO commit=9d7d647775

@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "commit": "3033a4906cc06ee3cde9b92b005c99e78c4e1153",
+    "short": "3033a4906c",
+    "clean": true,
+    "version": "0.11.0",
+    "binary": "/opt/basalt/pr3997/base/bin/basalt",
+    "binary_sha256": "b61a8cd85a082dd91a7cfd780eae4b40d92d66f06fe4271f561e6d7435b22e43"
+  },
+  "candidate": {
+    "commit": "9d7d647775b5f49912836b71e521ea7ead2dac5f",
+    "short": "9d7d647775",
+    "clean": true,
+    "version": "0.11.0",
+    "binary": "/opt/basalt/pr3997/candidate/bin/basalt",
+    "binary_sha256": "77813fa9dfc0a346184208dc17d55cb6b21f18ebf3219c6c0fb1a19e51b5ac61"
+  }
+}

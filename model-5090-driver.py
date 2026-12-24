@@ -101,12 +101,14 @@ def utc_now():
 def run(args):
     cases = json.load(open(args.cases))
     placement = None
+    engine_version = None
     startup_info = []
     request_records = []
     token_records = []
     utc_start = utc_now()
     t0 = time.monotonic()
     command = [BIN[args.arm], "--model", MODEL] + COMMON
+    binary_sha256 = hashlib.sha256(open(BIN[args.arm], "rb").read()).hexdigest()
     proc = subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                             stderr=subprocess.DEVNULL, bufsize=0)
     os.makedirs(os.path.dirname(args.transcript), exist_ok=True)
@@ -114,6 +116,8 @@ def run(args):
         wait_ready(proc, out, startup_info)
         startup_ms = round((time.monotonic() - t0) * 1000.0, 3)
         for line in startup_info:
+            if line.startswith("INFO ") and " engine=" in line:
+                engine_version = line.rsplit("engine=", 1)[1].strip()
             if "expert_slots=" in line:
                 w = line.split()
                 placement = {
@@ -154,6 +158,7 @@ def run(args):
         "run_id": args.run_id, "workload": args.workload, "round": args.round,
         "slot": args.slot, "arm": args.arm, "pid": proc.pid, "exit": proc.returncode,
         "command": " ".join(command), "utc_start": utc_start, "utc_end": utc_end,
+        "binary_sha256": binary_sha256, "engine_version": engine_version,
         "startup_ms": startup_ms,
         "prompt_ms": round(sum(r["prompt_ms"] for r in request_records), 3),
         "decode_ms": round(sum(r["decode_ms"] for r in request_records), 3),

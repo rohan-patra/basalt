@@ -10,9 +10,14 @@ assert len(rows) == 24 and len(comparison) == 72
 assert len({r["run_id"] for r in rows}) == 24
 assert len({r["pid"] for r in rows}) == 24
 tokens = 0
+builds = json.loads((ROOT / "model-5090-builds.json").read_text())
 for row in rows:
     lines = (ROOT / row["transcript"]).read_text().splitlines()
     assert sum(l == "READY 2048 stop" for l in lines) == 1
+    assert row["engine_version"] == "0.11.0"
+    assert builds[row["arm"]]["version"] == "0.11.0" and builds[row["arm"]]["clean"] and row["binary_sha256"] == builds[row["arm"]]["binary_sha256"]
+    assert "--model /models/mistral5-nano-preview-mxfp4.basalt --serve --gpu 0" in row["command"]
+    assert " engine=0.11.0" in next(l for l in lines if l.startswith("INFO "))
     assert sum(l.startswith("REUSED 0") for l in lines) == 3
     tlines = [l for l in lines if l.startswith("T ")]
     dlines = [l.split() for l in lines if l.startswith("DONE ")]
