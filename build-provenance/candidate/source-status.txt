@@ -1,0 +1,4 @@
+$ git -C /opt/basalt/fresh/candidate rev-parse HEAD
+9d7d647775b5f49912836b71e521ea7ead2dac5f
+$ git -C /opt/basalt/fresh/candidate status --porcelain=v1 --untracked-files=all
+$ git -C /opt/basalt/fresh/candidate diff --exit-code

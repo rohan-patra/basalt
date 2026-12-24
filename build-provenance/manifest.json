@@ -1,0 +1,64 @@
+{
+  "capture_id": "basalt-pr3997-build-provenance",
+  "host": "wrx80-bench",
+  "files": {
+    "verify.py": {
+      "path": "verify.py",
+      "sha256": "9133f1ae8090cbfc90475e79ee9614ccace343f89c6cdc7192811c194b74edb7"
+    },
+    "builds.json": {
+      "path": "builds.json",
+      "sha256": "dcf390c62877c0898749c82f669770ed32d463ab77b7e09375cbe5fb476d9638"
+    },
+    "baseline/configure.log": {
+      "path": "baseline/configure.log",
+      "sha256": "c9646bd195ef6ade52bbbf7ae70c689ce438e13a87a4cf45be9ab3059bbafaf4"
+    },
+    "baseline/CMakeCache.txt": {
+      "path": "baseline/CMakeCache.txt",
+      "sha256": "294d8ccace48207bad2858b62aa15b6773cc120f70dba4c6fd621f5b7db266e1"
+    },
+    "baseline/configure.json": {
+      "path": "baseline/configure.json",
+      "sha256": "6cdb5924997bfe6bbe716ff7b13f531514eb3f166aea1da5eca10d5c8a82429e"
+    },
+    "baseline/sha256sum.txt": {
+      "path": "baseline/sha256sum.txt",
+      "sha256": "2a00afedcf41a0ac3a916eddae026830f693562bc97a16fc9e08d0edbbb26326"
+    },
+    "baseline/source-status.txt": {
+      "path": "baseline/source-status.txt",
+      "sha256": "5822a73953e15a8f6ee947ebb0e601777fcb8f23130721329783a0d25c19119e"
+    },
+    "candidate/configure.log": {
+      "path": "candidate/configure.log",
+      "sha256": "59e3fb07090fd6b25f0c186e208f7c4e67b970eb56a6c9b9d4e1c0d9eeb93f01"
+    },
+    "candidate/CMakeCache.txt": {
+      "path": "candidate/CMakeCache.txt",
+      "sha256": "4eeedb202df01ffc676cbfd11a407380658308613f1b26783dd3a4ce11073203"
+    },
+    "candidate/configure.json": {
+      "path": "candidate/configure.json",
+      "sha256": "06039d86efa015057ade5d57c2fe43da55258df751c1127b9e26ec3714c96c08"
+    },
+    "candidate/sha256sum.txt": {
+      "path": "candidate/sha256sum.txt",
+      "sha256": "f1c6bf1d478a2d9c493ffed169e32347e54e698e54e564dd668d6ba46574d815"
+    },
+    "candidate/source-status.txt": {
+      "path": "candidate/source-status.txt",
+      "sha256": "7a97b2e9bfb7ab9cdda8070e8a1de10cdc67baf5e9f8fe6e8cef375f315be303"
+    }
+  },
+  "sources": {
+    "baseline": {
+      "commit": "3033a4906cc06ee3cde9b92b005c99e78c4e1153",
+      "binary_sha256": "abaecfd2d8ed2b7b0a941d5c808fb29d0d5806f76f2d3b65ad4c42d71adf1651"
+    },
+    "candidate": {
+      "commit": "9d7d647775b5f49912836b71e521ea7ead2dac5f",
+      "binary_sha256": "0e4814e8c08da5fd582630a84f209ffa31bdd47ed5aa69a478a3a0ef8e0e0b3f"
+    }
+  }
+}

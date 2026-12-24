@@ -1,0 +1,4 @@
+$ git -C /opt/basalt/fresh/base rev-parse HEAD
+3033a4906cc06ee3cde9b92b005c99e78c4e1153
+$ git -C /opt/basalt/fresh/base status --porcelain=v1 --untracked-files=all
+$ git -C /opt/basalt/fresh/base diff --exit-code
