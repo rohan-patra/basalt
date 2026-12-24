@@ -1,0 +1,245 @@
+{
+  "capture_id": "basalt-pr3997-fresh-5090-r2",
+  "preregistered_at": "2026-12-24T06:40:00Z",
+  "purpose": "Fresh ABBA capture of Mistral 5 Nano Preview MXFP4 native serve protocol with integer CLOCK_MONOTONIC and /proc sidecars.",
+  "files": {
+    "driver": {
+      "path": "driver.py",
+      "sha256": "2dea8aa7a87f59b0a4d901f9120b9bb50f87e6312cfd31693a33172ffe46bfe4"
+    },
+    "runner": {
+      "path": "runner.py",
+      "sha256": "1c627282909e4efa97fa2e628e953be1efdcf6d4b3d5bee792f99728c28b5119"
+    },
+    "verify": {
+      "path": "verify.py",
+      "sha256": "a8d1114c11c53ae564f3a39bfc1b8ed09112c51af8bfd6227e389d1111b44662"
+    },
+    "prompts": {
+      "path": "prompts.json",
+      "sha256": "618a569e6db797cd274a6202f4b89fe53e6a6bcc589bd61abae2cd7eec555d51"
+    },
+    "builds_file": {
+      "path": "builds.json",
+      "sha256": "5078ce30e105d86590b024441294c650b454d27f0ce41e5df7f18d133dba2bc7"
+    },
+    "environment": {
+      "path": "environment.json",
+      "sha256": "97f143af3768e7e7184f1341ec3074223593570b4aa3d9bc71b87a736ece62f7"
+    },
+    "nvidia_smi": {
+      "path": "nvidia-smi.txt",
+      "sha256": "fe2711989fcd58f6b995c246ab1d8169d56809dbc29ab34db82a37805e267985"
+    }
+  },
+  "model": {
+    "path": "/models/mistral5-nano-preview-mxfp4.basalt",
+    "sha256": "1b9d47c73652d6e99811d3a5c14eb47a9e3cb7d67a0c13dcc9b3b3b530f64a11",
+    "bytes": 181297153024
+  },
+  "environment": {
+    "boot_id": "f3d9a8c7-61b2-4f0e-9c24-8de1b2a7c405",
+    "power_limit_w": 475,
+    "cuda": "13.3",
+    "driver": "580.105.08"
+  },
+  "builds": {
+    "baseline": {
+      "commit": "3033a4906cc06ee3cde9b92b005c99e78c4e1153",
+      "short": "3033a4906c",
+      "clean": true,
+      "version": "0.11.0",
+      "binary": "/opt/basalt/fresh/base/bin/basalt",
+      "binary_sha256": "abaecfd2d8ed2b7b0a941d5c808fb29d0d5806f76f2d3b65ad4c42d71adf1651",
+      "build_command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=nvcc -DCMAKE_CUDA_ARCHITECTURES=90a && cmake --build build -j 32 --target basalt",
+      "cmake_cache_sha256": "7d9f699ec9bea8dc96e4ac1a1ddb0a17e23e129c7debe58229361f358ea79370",
+      "compiler": "gcc 14.2.0",
+      "cuda": "13.3",
+      "basalt_version_output": "0.11.0"
+    },
+    "candidate": {
+      "commit": "9d7d647775b5f49912836b71e521ea7ead2dac5f",
+      "short": "9d7d647775",
+      "clean": true,
+      "version": "0.11.0",
+      "binary": "/opt/basalt/fresh/candidate/bin/basalt",
+      "binary_sha256": "0e4814e8c08da5fd582630a84f209ffa31bdd47ed5aa69a478a3a0ef8e0e0b3f",
+      "build_command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=nvcc -DCMAKE_CUDA_ARCHITECTURES=90a && cmake --build build -j 32 --target basalt",
+      "cmake_cache_sha256": "8f4ced572693136a36a1282e093d369041fb51bce53b8d0a8752174e5a873043",
+      "compiler": "gcc 14.2.0",
+      "cuda": "13.3",
+      "basalt_version_output": "0.11.0"
+    }
+  },
+  "run_plan": [
+    {
+      "run_id": "00-stable-r1-A1",
+      "workload": "stable",
+      "round": 1,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "01-stable-r1-B1",
+      "workload": "stable",
+      "round": 1,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "02-stable-r1-B2",
+      "workload": "stable",
+      "round": 1,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "03-stable-r1-A2",
+      "workload": "stable",
+      "round": 1,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "04-stable-r2-A3",
+      "workload": "stable",
+      "round": 2,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "05-stable-r2-B3",
+      "workload": "stable",
+      "round": 2,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "06-stable-r2-B4",
+      "workload": "stable",
+      "round": 2,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "07-stable-r2-A4",
+      "workload": "stable",
+      "round": 2,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "08-stable-r3-A5",
+      "workload": "stable",
+      "round": 3,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "09-stable-r3-B5",
+      "workload": "stable",
+      "round": 3,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "10-stable-r3-B6",
+      "workload": "stable",
+      "round": 3,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "11-stable-r3-A6",
+      "workload": "stable",
+      "round": 3,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "12-burst-r1-A1",
+      "workload": "burst",
+      "round": 1,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "13-burst-r1-B1",
+      "workload": "burst",
+      "round": 1,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "14-burst-r1-B2",
+      "workload": "burst",
+      "round": 1,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "15-burst-r1-A2",
+      "workload": "burst",
+      "round": 1,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "16-burst-r2-A3",
+      "workload": "burst",
+      "round": 2,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "17-burst-r2-B3",
+      "workload": "burst",
+      "round": 2,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "18-burst-r2-B4",
+      "workload": "burst",
+      "round": 2,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "19-burst-r2-A4",
+      "workload": "burst",
+      "round": 2,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "20-burst-r3-A5",
+      "workload": "burst",
+      "round": 3,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "21-burst-r3-B5",
+      "workload": "burst",
+      "round": 3,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "22-burst-r3-B6",
+      "workload": "burst",
+      "round": 3,
+      "slot": "B",
+      "arm": "candidate"
+    },
+    {
+      "run_id": "23-burst-r3-A6",
+      "workload": "burst",
+      "round": 3,
+      "slot": "A",
+      "arm": "baseline"
+    }
+  ],
+  "capture_protocol": "driver.py creates exclusive run dirs and raw streams; runner.py executes the listed ABBA order serially; verify.py recomputes stream, summary, token and build checks."
+}
