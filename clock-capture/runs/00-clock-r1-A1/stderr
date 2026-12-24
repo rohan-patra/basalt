@@ -1,0 +1,5 @@
+basalt serve: conversation cache: value eviction, the least expected prefill saved per MiB leaves first
+basalt serve: warning: conversation cache on disk off: --prompt-cache 0
+basalt loader: the cards' share is read (1.49 GiB in 2.41 s); RAM next
+basalt: RAM expert tier 17.50 GiB (672 of 672 experts per layer) loaded in 4.26 s
+basalt: warning: ram-tier-4096 registered 17920 MiB with host VMM; its pages stay resident but can be paged out

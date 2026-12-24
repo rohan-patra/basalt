@@ -1,0 +1,24 @@
+INFO logit_bias=131072 context=2048 spec=0 mtp_max=0 lookup=0 engine=0.11.0
+INFO eos_ids=2
+INFO text_prompt=1
+INFO commit=9d7d647775
+INFO quant=mxfp4 gpus=0000:01:00.0 expert_slots=672 expert_slots_primary=672 ram_experts_mib=17920 kv=fp8 spill_experts=9184 spill_total=14336 spill_bytes=38520524672 media_cache=1
+READY 2048 stop
+REUSED 0
+T 70765
+T 81766
+T 79150
+T 45416
+T 20855
+T 57877
+T 9653
+T 97758
+T 108908
+T 1484
+T 3858
+T 101012
+T 52605
+T 8550
+T 22902
+T 62336
+DONE 16 16 253.6 416.3 length 0 0 0 1233 4480 0 894 0.0 16 0 16 253.2
