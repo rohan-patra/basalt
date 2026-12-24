@@ -1,0 +1,104 @@
+{
+  "capture_id": "basalt-pr3997-startup-capture-r3",
+  "host": "wrx80-bench",
+  "files": {
+    "provenance.json": {
+      "path": "provenance.json",
+      "sha256": "36e62b98e1343c4bafe6859d5cef638697ad513be257d17183f55d29c3295735"
+    },
+    "driver.py": {
+      "path": "driver.py",
+      "sha256": "2dc0eb8d0a17da50b62bb69f1f651473bb348cc015ffe6b97b1fa965ac0bf034"
+    },
+    "runner.py": {
+      "path": "runner.py",
+      "sha256": "cd3c447ea7f666f9cca31746f2ebdff54faffeb6378eb8e3bb3f15d7a5f9189a"
+    },
+    "verify.py": {
+      "path": "verify.py",
+      "sha256": "1d1323709af4e2372a2098bebc7cdbfd62d51f6bfc6a29da7b8e501ae7fbd833"
+    },
+    "builds.json": {
+      "path": "builds.json",
+      "sha256": "94819f466c4c9143799d5e1002606ce52a957d97bd3f0b58bf71c02de6b67277"
+    },
+    "environment.json": {
+      "path": "environment.json",
+      "sha256": "134e3a4fde495c8dd565ca0f883a4144b487e14a79f9941889c1f44f8c928a84"
+    },
+    "nvidia-smi.txt": {
+      "path": "nvidia-smi.txt",
+      "sha256": "e560894b56dc4bf9c9197c1347b8e1e90e0e024bbc1cf8ff3a68d1b14b87b633"
+    },
+    "clock_resolution.json": {
+      "path": "clock_resolution.json",
+      "sha256": "855d06e2c6688a6275be90f80f0c49fd42ead08a78953e8e6d3dce71e3b8ec0d"
+    },
+    "filtering.json": {
+      "path": "filtering.json",
+      "sha256": "fb8eab37b438c9e1916c5be806d5bc8c0719df3d277d450eb5e40c651b8470d9"
+    },
+    "README.md": {
+      "path": "README.md",
+      "sha256": "730d290ee41fb79c1fd62fbe06f856534478aa6d52b16c3ff1ede54bd300777e"
+    },
+    "model/experts.layout": {
+      "path": "model/experts.layout",
+      "sha256": "3beac18a5699fbb4858587a0d4a64925cb20e2eaebd5135a827a42a728b8c869"
+    },
+    "model/metadata.json": {
+      "path": "model/metadata.json",
+      "sha256": "87e5bcdf9c85510a47887d5507c920f3f0a68aac1332d50ccaedd9392a3be5c0"
+    }
+  },
+  "builds": {
+    "baseline": {
+      "commit": "3033a4906cc06ee3cde9b92b005c99e78c4e1153",
+      "short": "3033a4906c",
+      "clean": true,
+      "version": "0.11.0",
+      "binary": "/opt/basalt/fresh/base/bin/basalt",
+      "binary_sha256": "abaecfd2d8ed2b7b0a941d5c808fb29d0d5806f76f2d3b65ad4c42d71adf1651",
+      "build_command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=nvcc -DCMAKE_CUDA_ARCHITECTURES=120 && cmake --build build -j 32 --target basalt",
+      "cmake_cache_sha256": "294d8ccace48207bad2858b62aa15b6773cc120f70dba4c6fd621f5b7db266e1",
+      "cmake_cache_artifact": "filtered 22-line extract; see filtering.json and build-provenance/filtering.json",
+      "cmake_cache_complete": false,
+      "configure_log_sha256": "adcb031211f5d0770366e10bc70049b08a98b3fa4070d54223cb3aa5c22cfe48",
+      "compiler": "gcc 14.2.0",
+      "cuda": "13.3",
+      "basalt_version_output": "0.11.0"
+    },
+    "candidate": {
+      "commit": "9d7d647775b5f49912836b71e521ea7ead2dac5f",
+      "short": "9d7d647775",
+      "clean": true,
+      "version": "0.11.0",
+      "binary": "/opt/basalt/fresh/candidate/bin/basalt",
+      "binary_sha256": "0e4814e8c08da5fd582630a84f209ffa31bdd47ed5aa69a478a3a0ef8e0e0b3f",
+      "build_command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=nvcc -DCMAKE_CUDA_ARCHITECTURES=120 && cmake --build build -j 32 --target basalt",
+      "cmake_cache_sha256": "4eeedb202df01ffc676cbfd11a407380658308613f1b26783dd3a4ce11073203",
+      "cmake_cache_artifact": "filtered 22-line extract; see filtering.json and build-provenance/filtering.json",
+      "cmake_cache_complete": false,
+      "configure_log_sha256": "d6d3d99bc2781e7fa76d6ad2537323d8496f05236ea424400dd2827851a7c26a",
+      "compiler": "gcc 14.2.0",
+      "cuda": "13.3",
+      "basalt_version_output": "0.11.0"
+    }
+  },
+  "run_plan": [
+    {
+      "run_id": "00-startup-r3-B1",
+      "workload": "startup",
+      "round": 1,
+      "slot": "B",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "01-startup-r3-C1",
+      "workload": "startup",
+      "round": 1,
+      "slot": "C",
+      "arm": "candidate"
+    }
+  ]
+}

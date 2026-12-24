@@ -1,0 +1,12 @@
+{"stage":"before_readline","line_index":0,"mono_ns":140072209432649}
+{"stage":"after_readline","line_index":0,"mono_ns":140072209473649}
+{"stage":"before_readline","line_index":1,"mono_ns":140072414224796}
+{"stage":"after_readline","line_index":1,"mono_ns":140072414265813}
+{"stage":"before_readline","line_index":2,"mono_ns":140072619016943}
+{"stage":"after_readline","line_index":2,"mono_ns":140072619057977}
+{"stage":"before_readline","line_index":3,"mono_ns":140072823809090}
+{"stage":"after_readline","line_index":3,"mono_ns":140072823850141}
+{"stage":"before_readline","line_index":4,"mono_ns":140073028601237}
+{"stage":"after_readline","line_index":4,"mono_ns":140073028642305}
+{"stage":"before_readline","line_index":5,"mono_ns":140086380853245}
+{"stage":"after_readline","line_index":5,"mono_ns":140086382996464}
