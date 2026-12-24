@@ -1,0 +1,58 @@
+{
+  "capture_id": "basalt-pr3997-build-provenance",
+  "kind": "CMakeCache filtered extract",
+  "complete_cache": false,
+  "note": "baseline/CMakeCache.txt and candidate/CMakeCache.txt are 22-line filtered extracts, not complete CMakeCache.txt files. The full caches were not retained in this packet. The retained lines are verbatim; no retained line was rewritten.",
+  "filter": "retain CMake's generated header and directory provenance plus the named configuration entries CMAKE_BUILD_TYPE, CMAKE_CUDA_ARCHITECTURES, CMAKE_CUDA_COMPILER, CMAKE_CUDA_HOST_COMPILER, CMAKE_C_COMPILER, CMAKE_CXX_COMPILER, CMAKE_GENERATOR, CMAKE_HOME_DIRECTORY, CUDAToolkit_ROOT, BASALT_MODELS, BASALT_NVTX, BASALT_BUILD_BENCH, BUILD_TESTING, WERROR, PEER_ADA, PEER_AMPERE; omit every other cache entry and blank separator",
+  "files": {
+    "baseline/CMakeCache.txt": {
+      "lines": 22,
+      "bytes": 746,
+      "sha256": "294d8ccace48207bad2858b62aa15b6773cc120f70dba4c6fd621f5b7db266e1",
+      "complete_cache": false,
+      "retained_fields": [
+        "CMAKE_BUILD_TYPE",
+        "CMAKE_CUDA_ARCHITECTURES",
+        "CMAKE_CUDA_COMPILER",
+        "CMAKE_CUDA_HOST_COMPILER",
+        "CMAKE_C_COMPILER",
+        "CMAKE_CXX_COMPILER",
+        "CMAKE_GENERATOR",
+        "CMAKE_HOME_DIRECTORY",
+        "CUDAToolkit_ROOT",
+        "BASALT_MODELS",
+        "BASALT_NVTX",
+        "BASALT_BUILD_BENCH",
+        "BUILD_TESTING",
+        "WERROR",
+        "PEER_ADA",
+        "PEER_AMPERE"
+      ]
+    },
+    "candidate/CMakeCache.txt": {
+      "lines": 22,
+      "bytes": 756,
+      "sha256": "4eeedb202df01ffc676cbfd11a407380658308613f1b26783dd3a4ce11073203",
+      "complete_cache": false,
+      "retained_fields": [
+        "CMAKE_BUILD_TYPE",
+        "CMAKE_CUDA_ARCHITECTURES",
+        "CMAKE_CUDA_COMPILER",
+        "CMAKE_CUDA_HOST_COMPILER",
+        "CMAKE_C_COMPILER",
+        "CMAKE_CXX_COMPILER",
+        "CMAKE_GENERATOR",
+        "CMAKE_HOME_DIRECTORY",
+        "CUDAToolkit_ROOT",
+        "BASALT_MODELS",
+        "BASALT_NVTX",
+        "BASALT_BUILD_BENCH",
+        "BUILD_TESTING",
+        "WERROR",
+        "PEER_ADA",
+        "PEER_AMPERE"
+      ]
+    }
+  },
+  "sha256sums_preserved": "The 13 pre-existing SHA256SUMS entries were not changed; this disclosure is an additional file."
+}

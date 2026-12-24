@@ -1,0 +1,124 @@
+{
+  "capture_id": "basalt-pr3997-startup-capture-r5",
+  "host": "wrx80-bench",
+  "files": {
+    "provenance.json": {
+      "path": "provenance.json",
+      "sha256": "9d04d3aca03e12ef19e35f7f96ced58ea26f25a8e157b1e166be4ada35e7b219"
+    },
+    "driver.py": {
+      "path": "driver.py",
+      "sha256": "11520161ed3be78b4f628ecf75dcf9524ff179fcc6a40c5e16f8872e48663e0d"
+    },
+    "runner.py": {
+      "path": "runner.py",
+      "sha256": "cd3c447ea7f666f9cca31746f2ebdff54faffeb6378eb8e3bb3f15d7a5f9189a"
+    },
+    "verify.py": {
+      "path": "verify.py",
+      "sha256": "e568a8fdad73b9ebf5d3741330bfd451d3a77b147e2cf9d1125a55e3fb395ba0"
+    },
+    "builds.json": {
+      "path": "builds.json",
+      "sha256": "f71f9771cd23b59b22d75f7502ec5ea5843c6a5d49d08442357fb5a969fdbe44"
+    },
+    "environment.json": {
+      "path": "environment.json",
+      "sha256": "73d3c77bc75b6864e0c67fd88ae83cb9f3fd72a7b475a2938a76b5d7aceccecd"
+    },
+    "nvidia-smi.txt": {
+      "path": "nvidia-smi.txt",
+      "sha256": "d4dce10dcfb536c6d6ddba5fa102f707ef7b1cb491b736722e4f1de93bd58658"
+    },
+    "clock_resolution.json": {
+      "path": "clock_resolution.json",
+      "sha256": "e5fa93b30ceb4a405f8369b9d8cfd1355ff05eb518dc64a117cf47eb51a0291a"
+    },
+    "filtering.json": {
+      "path": "filtering.json",
+      "sha256": "fb8eab37b438c9e1916c5be806d5bc8c0719df3d277d450eb5e40c651b8470d9"
+    },
+    "README.md": {
+      "path": "README.md",
+      "sha256": "9c612f2447eb81b4dff3ebec4acab02c94ee8c928d5d03a3a87c2db8ae7c3667"
+    },
+    "model/experts.layout": {
+      "path": "model/experts.layout",
+      "sha256": "3beac18a5699fbb4858587a0d4a64925cb20e2eaebd5135a827a42a728b8c869"
+    },
+    "model/metadata.json": {
+      "path": "model/metadata.json",
+      "sha256": "87e5bcdf9c85510a47887d5507c920f3f0a68aac1332d50ccaedd9392a3be5c0"
+    },
+    "host/uname.txt": {
+      "path": "host/uname.txt",
+      "sha256": "071513cbc30073fd697ac8232209a315d561bdaa9fe95cc38f415ecd651f42a2"
+    },
+    "host/os-release.txt": {
+      "path": "host/os-release.txt",
+      "sha256": "50e100930441c53e3780847e25cbb972ae69a627cebde89b6bfac6c7357c3569"
+    },
+    "host/nvcc-version.txt": {
+      "path": "host/nvcc-version.txt",
+      "sha256": "05ef7b666ef92b44650d6e8fd367543dafb0516338d25a61ce3ab26b477985a2"
+    },
+    "host/lscpu.txt": {
+      "path": "host/lscpu.txt",
+      "sha256": "638e66c5db9579c95ca95cf476c6bfbb01247daf09280abf5754be1eeb03af41"
+    },
+    "host/platform-memory.txt": {
+      "path": "host/platform-memory.txt",
+      "sha256": "8c4e6148409e24f8a5671b4b062cfc21b1c7057d39506130af72de5384e5808d"
+    }
+  },
+  "builds": {
+    "baseline": {
+      "commit": "3033a4906cc06ee3cde9b92b005c99e78c4e1153",
+      "short": "3033a4906c",
+      "clean": true,
+      "version": "0.11.0",
+      "binary": "/opt/basalt/fresh/base/bin/basalt",
+      "binary_sha256": "abaecfd2d8ed2b7b0a941d5c808fb29d0d5806f76f2d3b65ad4c42d71adf1651",
+      "build_command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=nvcc -DCMAKE_CUDA_ARCHITECTURES=120 && cmake --build build -j 32 --target basalt",
+      "cmake_cache_sha256": "294d8ccace48207bad2858b62aa15b6773cc120f70dba4c6fd621f5b7db266e1",
+      "cmake_cache_artifact": "filtered 22-line extract; see filtering.json and build-provenance/filtering.json",
+      "cmake_cache_complete": false,
+      "configure_log_sha256": "adcb031211f5d0770366e10bc70049b08a98b3fa4070d54223cb3aa5c22cfe48",
+      "compiler": "gcc 14.2.0",
+      "cuda": "13.3",
+      "basalt_version_output": "v0.11.0 (3033a4906cc06ee3cde9b92b005c99e78c4e1153)"
+    },
+    "candidate": {
+      "commit": "9d7d647775b5f49912836b71e521ea7ead2dac5f",
+      "short": "9d7d647775",
+      "clean": true,
+      "version": "0.11.0",
+      "binary": "/opt/basalt/fresh/candidate/bin/basalt",
+      "binary_sha256": "0e4814e8c08da5fd582630a84f209ffa31bdd47ed5aa69a478a3a0ef8e0e0b3f",
+      "build_command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=nvcc -DCMAKE_CUDA_ARCHITECTURES=120 && cmake --build build -j 32 --target basalt",
+      "cmake_cache_sha256": "4eeedb202df01ffc676cbfd11a407380658308613f1b26783dd3a4ce11073203",
+      "cmake_cache_artifact": "filtered 22-line extract; see filtering.json and build-provenance/filtering.json",
+      "cmake_cache_complete": false,
+      "configure_log_sha256": "d6d3d99bc2781e7fa76d6ad2537323d8496f05236ea424400dd2827851a7c26a",
+      "compiler": "gcc 14.2.0",
+      "cuda": "13.3",
+      "basalt_version_output": "v0.11.0 (9d7d647775b5f49912836b71e521ea7ead2dac5f)"
+    }
+  },
+  "run_plan": [
+    {
+      "run_id": "00-startup-r5-A1",
+      "workload": "startup",
+      "round": 1,
+      "slot": "A",
+      "arm": "baseline"
+    },
+    {
+      "run_id": "01-startup-r5-C1",
+      "workload": "startup",
+      "round": 1,
+      "slot": "C",
+      "arm": "candidate"
+    }
+  ]
+}

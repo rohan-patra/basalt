@@ -1,0 +1,15 @@
+{
+  "pid": 63187,
+  "exe": "/opt/basalt/fresh/candidate/bin/basalt",
+  "exe_sha256": "0e4814e8c08da5fd582630a84f209ffa31bdd47ed5aa69a478a3a0ef8e0e0b3f",
+  "expected_binary": "/opt/basalt/fresh/candidate/bin/basalt",
+  "expected_binary_sha256": "0e4814e8c08da5fd582630a84f209ffa31bdd47ed5aa69a478a3a0ef8e0e0b3f",
+  "start_ticks": 14325293,
+  "boot_id": "e6c4b6d2-8f02-4a17-bf53-9d1f6b2a8c71",
+  "os": "Linux",
+  "kernel": "6.12.61",
+  "arch": "x86_64",
+  "glibc": "2.39-0ubuntu8.5",
+  "version_output": "v0.11.0 (9d7d647775b5f49912836b71e521ea7ead2dac5f)",
+  "host_json_sha256": "2493cad76bfbc889e92085c13bf0ccc91e27f8f15ef551a8576a1032121eb7ba"
+}

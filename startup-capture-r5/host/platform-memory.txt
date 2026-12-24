@@ -1,0 +1,12 @@
+# include/basalt/platform/memory.hpp lines 162-171 at 3033a4906c and 9d7d647775 (identical)
+// Portable registrations consume each WDDM adapter's host-side non-local budget where it has one; an adapter with no
+// dedicated video memory has none, and there the driver's own refusal is the limit. Host VMM instead backs the
+// CPU tier without registering the same pages on every adapter; other platforms keep their existing allocation path.
+#if defined(_WIN32)
+inline constexpr bool kBoundHostRegistration = true;
+inline constexpr bool kPreferHostVmm = true;
+#else
+inline constexpr bool kBoundHostRegistration = false;
+inline constexpr bool kPreferHostVmm = false;
+#endif
+uint64_t system_page_size();

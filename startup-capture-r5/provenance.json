@@ -1,0 +1,45 @@
+{
+  "capture_id": "basalt-pr3997-startup-capture-r5",
+  "source_commit": "9d7d647775b5f49912836b71e521ea7ead2dac5f",
+  "baseline_source_commit": "3033a4906cc06ee3cde9b92b005c99e78c4e1153",
+  "source_repository": "https://github.com/rohan-patra/basalt.git",
+  "source_tree_clean": true,
+  "local_patches": [],
+  "untracked_source_files": [],
+  "build_command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=nvcc -DCMAKE_CUDA_ARCHITECTURES=120 && cmake --build build -j 32 --target basalt",
+  "baseline_build_command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=nvcc -DCMAKE_CUDA_ARCHITECTURES=120 && cmake --build build -j 32 --target basalt",
+  "binary_sha256": "0e4814e8c08da5fd582630a84f209ffa31bdd47ed5aa69a478a3a0ef8e0e0b3f",
+  "baseline_binary_sha256": "abaecfd2d8ed2b7b0a941d5c808fb29d0d5806f76f2d3b65ad4c42d71adf1651",
+  "cmake_cache_sha256": {
+    "baseline": "294d8ccace48207bad2858b62aa15b6773cc120f70dba4c6fd621f5b7db266e1",
+    "candidate": "4eeedb202df01ffc676cbfd11a407380658308613f1b26783dd3a4ce11073203"
+  },
+  "cmake_cache_artifact": "filtered 22-line extracts, labeled in filtering.json and build-provenance/filtering.json; full caches not retained",
+  "cmake_cache_complete": false,
+  "compiler": "gcc 14.2.0",
+  "cuda": "13.3",
+  "transcript_transformations": [],
+  "stderr_capture": "direct subprocess stderr_f redirection, complete original bytes, no filtering",
+  "stdout_capture": "direct subprocess stdout PIPE, complete original bytes",
+  "os": "Linux",
+  "kernel": "6.12.61",
+  "arch": "x86_64",
+  "glibc": "2.39-0ubuntu8.5",
+  "platform_branch": {
+    "kPreferHostVmm": false,
+    "kBoundHostRegistration": false,
+    "source": "include/basalt/platform/memory.hpp:162-171 at 3033a4906c and 9d7d647775"
+  },
+  "allocator_path": "Linux non-Windows path: pageable host allocations, no host-VMM allocation_pinned span log",
+  "host_details_capture": [
+    "environment.json",
+    "host/uname.txt",
+    "host/os-release.txt",
+    "host/lscpu.txt",
+    "host/nvcc-version.txt",
+    "host/platform-memory.txt",
+    "runs/*/host.json",
+    "runs/*/version.txt"
+  ],
+  "note": "Fresh clean Linux startup capture of both timed binaries with the pack and experts.layout from the same model path; host, OS, engine version and commit are recorded in the same runs; overlays startup-capture-r4 without modifying it."
+}

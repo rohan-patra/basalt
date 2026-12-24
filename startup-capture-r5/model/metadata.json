@@ -1,0 +1,14 @@
+{
+  "pack_path": "/models/Mistral-5-Nano-Preview-MXFP4.basalt",
+  "pack_sha256": "a4112e8130f4ac34979a4e3b41ef93327786e5cb85a8ccc64d8a25a653fcc200",
+  "pack_bytes": 59214119810,
+  "experts_layout": "model/experts.layout",
+  "experts_layout_sha256": "3beac18a5699fbb4858587a0d4a64925cb20e2eaebd5135a827a42a728b8c869",
+  "experts_layout_bytes": 930,
+  "experts_layout_entries": 29,
+  "blob_bytes_each": 3342336,
+  "n_expert": 512,
+  "total_experts_bytes": 49627004928,
+  "spec": 0,
+  "note": "expert entries from the same pack section as the capture; spec 0 drops the MTP layer, leaving 28 layers."
+}
