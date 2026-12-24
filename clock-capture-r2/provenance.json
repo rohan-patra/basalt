@@ -1,0 +1,15 @@
+{
+  "source_commit": "9d7d647775b5f49912836b71e521ea7ead2dac5f",
+  "source_repository": "https://github.com/rohan-patra/basalt.git",
+  "source_tree_clean": true,
+  "local_patches": [],
+  "untracked_source_files": [],
+  "build_command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=nvcc -DCMAKE_CUDA_ARCHITECTURES=90a && cmake --build build -j 32 --target basalt",
+  "binary_sha256": "0e4814e8c08da5fd582630a84f209ffa31bdd47ed5aa69a478a3a0ef8e0e0b3f",
+  "cmake_cache_sha256": "8f4ced572693136a36a1282e093d369041fb51bce53b8d0a8752174e5a873043",
+  "compiler": "gcc 14.2.0",
+  "cuda": "13.3",
+  "transcript_transformations": [],
+  "stderr_capture": "direct subprocess stderr_f redirection, original bytes",
+  "note": "No source changes or local patches; one short capture of the candidate binary."
+}

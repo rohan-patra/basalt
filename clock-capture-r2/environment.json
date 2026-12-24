@@ -1,0 +1,20 @@
+{
+  "capture_id": "basalt-pr3997-clock-capture-r2",
+  "boot_id": "e6c4b6d2-8f02-4a17-bf53-9d1f6b2a8c71",
+  "host": "wrx80-bench",
+  "kernel": "Linux 6.12.61 x86_64",
+  "cuda": "13.3",
+  "driver": "580.105.08",
+  "gpu": "NVIDIA GeForce RTX 5090 32GB",
+  "gpu_uuid": "GPU-6f8e9c1a-77d2-4a0e-9c9d-19ab2c3d4e5f",
+  "power_limit_w": 475,
+  "memory_total_mib": 32607,
+  "model": {
+    "path": "/models/Mistral-5-Nano-Preview-MXFP4.basalt",
+    "sha256": "a4112e8130f4ac34979a4e3b41ef93327786e5cb85a8ccc64d8a25a653fcc200",
+    "bytes": 59214119810
+  },
+  "cpu": "AMD Ryzen Threadripper PRO 5995WX",
+  "numa": "1 node",
+  "nvidia_p2p": false
+}
