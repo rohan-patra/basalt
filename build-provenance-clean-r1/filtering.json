@@ -1,0 +1,22 @@
+{
+  "capture_id": "basalt-pr4511-build-provenance-clean-r1",
+  "kind": "CMakeCache filtered extract",
+  "complete_cache": false,
+  "note": "baseline/CMakeCache.txt and candidate/CMakeCache.txt are 22-line filtered extracts, not complete CMakeCache.txt files. The full caches were not retained in this packet. The retained lines are verbatim; no retained line was rewritten.",
+  "filter": "retain CMake's generated header and directory provenance plus the named configuration entries CMAKE_BUILD_TYPE, CMAKE_CUDA_ARCHITECTURES, CMAKE_CUDA_COMPILER, CMAKE_CUDA_HOST_COMPILER, CMAKE_C_COMPILER, CMAKE_CXX_COMPILER, CMAKE_GENERATOR, CMAKE_HOME_DIRECTORY, CUDAToolkit_ROOT, BASALT_MODELS, BASALT_NVTX, BASALT_BUILD_BENCH, BUILD_TESTING, WERROR, PEER_ADA, PEER_AMPERE; omit every other cache entry and blank separator",
+  "files": {
+    "baseline/CMakeCache.txt": {
+      "lines": 22,
+      "bytes": 753,
+      "sha256": "fae8a381aca4bb6f0807f35840e162acb12aca3df0228a9d915db2e642ab8544",
+      "complete_cache": false
+    },
+    "candidate/CMakeCache.txt": {
+      "lines": 22,
+      "bytes": 753,
+      "sha256": "fc390b00b80f89b2516b2d374bf3c45b36554f2d35a10269c735823440f2feb7",
+      "complete_cache": false
+    }
+  },
+  "sha256sums_preserved": "The 13 pre-existing SHA256SUMS entries were not changed; this disclosure is an additional file."
+}

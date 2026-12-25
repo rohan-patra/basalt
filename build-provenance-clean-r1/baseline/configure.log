@@ -1,0 +1,27 @@
+-- basalt: nvcc nvcc (CUDA 13.3, 13.0 or newer needed)
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- The CUDA compiler identification is NVIDIA 13.3.33
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda-13.3/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- basalt: x86-64, AVX2 / AVX-512 CPU kernels; CUDA arch 120
+-- Found CUDAToolkit: /usr/local/cuda-13.3 (found version "13.3.33")
+-- basalt: CUDA arch 120
+-- basalt: Python environment /opt/basalt/clean-42206052/.venv, made by /usr/bin/uv
+-- basalt: models qwen4exp;deepseek41;qwen35;qwen35moe;hy4flash;inkling2;ernie55;gemma4;glm5next;mistral5;museglimmer
+-- Configuring done (2.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: /opt/basalt/clean-42206052/build

@@ -1,0 +1,5 @@
+$ git -C /opt/basalt/clean-569bd7bf rev-parse HEAD
+569bd7bf5d940d1c2b679fffaaccd40f1fab69d2
+$ git -C /opt/basalt/clean-569bd7bf status --porcelain=v1 --untracked-files=all
+$ git -C /opt/basalt/clean-569bd7bf diff --exit-code
+

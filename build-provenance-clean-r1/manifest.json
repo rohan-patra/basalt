@@ -1,0 +1,70 @@
+{
+  "capture_id": "basalt-pr4511-build-provenance-clean-r1",
+  "host": "wrx80-bench",
+  "files": {
+    "baseline/CMakeCache.txt": {
+      "path": "baseline/CMakeCache.txt",
+      "sha256": "fae8a381aca4bb6f0807f35840e162acb12aca3df0228a9d915db2e642ab8544"
+    },
+    "baseline/configure.json": {
+      "path": "baseline/configure.json",
+      "sha256": "68b2c8103206ffc9781fbb865892cafbdd55bcf8e08ed07206c3563fbf26d6ab"
+    },
+    "baseline/configure.log": {
+      "path": "baseline/configure.log",
+      "sha256": "bc1c7079932502aa27c0669ecb1e80b858701cdbbb922d9fe1c5cd577933716e"
+    },
+    "baseline/sha256sum.txt": {
+      "path": "baseline/sha256sum.txt",
+      "sha256": "8d7feb22f47b51c6a03b372c50730915a76ce325b05787ea63ed1992b2ce82a6"
+    },
+    "baseline/source-status.txt": {
+      "path": "baseline/source-status.txt",
+      "sha256": "4e75acc03334f11cc06adda186d8b57a6c12b18a1a1864c5574971003c6ce484"
+    },
+    "builds.json": {
+      "path": "builds.json",
+      "sha256": "5468ca64cc5b4fcf6667e8702b4e6cd4f3424c47b17666f16f6215833708dea1"
+    },
+    "candidate/CMakeCache.txt": {
+      "path": "candidate/CMakeCache.txt",
+      "sha256": "fc390b00b80f89b2516b2d374bf3c45b36554f2d35a10269c735823440f2feb7"
+    },
+    "candidate/configure.json": {
+      "path": "candidate/configure.json",
+      "sha256": "48af66476f6e572abd637032587402c5054496537b3e213ecf45c32434e3fd62"
+    },
+    "candidate/configure.log": {
+      "path": "candidate/configure.log",
+      "sha256": "34337019a0af270ce83411a3260f72b715edd70a0d60fe1a64c003de8cde2323"
+    },
+    "candidate/sha256sum.txt": {
+      "path": "candidate/sha256sum.txt",
+      "sha256": "2b1bffbe0008ae816d38c3fbd019ecf400239c9891b7b4a9632540d695f7c626"
+    },
+    "candidate/source-status.txt": {
+      "path": "candidate/source-status.txt",
+      "sha256": "0d820de3e556ae19d47d32bda17450298a868ce8ec0748c35bf4d13db44ec0d5"
+    },
+    "filtering.json": {
+      "path": "filtering.json",
+      "sha256": "cf17eb4b8820888fd879a31883fcebd4541cec8e761fb3dfb05b5895e16e4f15"
+    },
+    "verify.py": {
+      "path": "verify.py",
+      "sha256": "4218ee7a3515dc0721d17f9f2c5ddfa2c8a28c8ef463b60059d2bda9271d01c1"
+    }
+  },
+  "sources": {
+    "baseline": {
+      "commit": "42206052f0f55cbbf46b0a6ab837b74856c967f6",
+      "binary_sha256": "20c557892f3701fdf13427cc336577e17d63fc964dc769dbc7b6887b3a86147c",
+      "bench_sha256": "442555783325aaff5f70635a863286cbc6af3adfcf845be16e9b98da19dbe976"
+    },
+    "candidate": {
+      "commit": "569bd7bf5d940d1c2b679fffaaccd40f1fab69d2",
+      "binary_sha256": "51c0555ffc056bed4dcd3b621e0d98564e5f0b8c722793f5a45c5719c5e90ef2",
+      "bench_sha256": "c72f6cd4095b8a88a07880c98e57a9b3d9261aff810f012e10ed8353d715829d"
+    }
+  }
+}

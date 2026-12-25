@@ -1,0 +1,17 @@
+basalt serve: conversation cache: value eviction, the least expected prefill saved per MiB leaves first
+basalt serve: warning: conversation cache on disk off: --prompt-cache 0
+basalt mistral5: VRAM reserve: 512 MiB (the model's default)
+basalt mistral5: 1 slot: KV pool 129 MiB (cells 14, a slot's state 115), shared scratch 86 MiB
+basalt mistral5: verify head: a 2-bit copy of its 262144 rows, 320 MiB
+basalt generate: RAM floor 2.6 GiB of 84.0 GiB free
+basalt mistral5: expert homes of 512 per layer: main card 240, second card 0, RAM 160, file 112; main card copies 0 (25924 MiB free as the tier opened)
+basalt mistral5: VRAM expert tier 20.9 GiB, 240 of 512 experts per layer (47%); CPU pool 15 workers
+basalt mistral5: weights: 4.04 GiB on the card, experts (MXFP4) 20.9 GiB on the cards (240 of 512 a layer), 13.9 GiB in RAM, embedding 1.50 GiB in RAM; context 2048, fp8 KV
+basalt loader: the cards' share is read (20.9 GiB in 18.6 s); RAM next
+basalt mistral5: RAM expert tier 13.9 GiB (160 of 512 experts per layer) loaded in 4.3 s
+basalt mistral5: prompt reserve: 3550 MiB free above the VRAM reserve (488 experts a layer staged)
+basalt-bench: model /models/Mistral-5-Nano-Preview-MXFP4.basalt (59,214,119,810 bytes, SHA-256 a4112e8130f4ac34979a4e3b41ef93327786e5cb85a8ccc64d8a25a653fcc200)
+basalt-bench: GPU NVIDIA GeForce RTX 5090 32 GiB GPU-6f8e9c1a-77d2-4a0e-9c9d-19ab2c3d4e5f, CUDA driver 580.105.08, one repetition
+basalt-bench: run 1 conv    175.2 tok/s, 1200 tokens
+basalt-bench: run 1 struct  161.9 tok/s, 1200 tokens
+basalt-bench: run 1 prose   170.2 tok/s, 1200 tokens

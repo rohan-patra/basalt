@@ -1,0 +1,2 @@
+20c557892f3701fdf13427cc336577e17d63fc964dc769dbc7b6887b3a86147c  /opt/basalt/clean-42206052/bin/basalt
+442555783325aaff5f70635a863286cbc6af3adfcf845be16e9b98da19dbe976  /opt/basalt/clean-42206052/bin/basalt-bench

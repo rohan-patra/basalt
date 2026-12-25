@@ -1,0 +1,30 @@
+{
+  "baseline": {
+    "commit": "42206052f0f55cbbf46b0a6ab837b74856c967f6",
+    "short": "42206052f0",
+    "clean": true,
+    "version": "0.11.0",
+    "binary": "/opt/basalt/clean-42206052/bin/basalt",
+    "binary_sha256": "20c557892f3701fdf13427cc336577e17d63fc964dc769dbc7b6887b3a86147c",
+    "bench_binary": "/opt/basalt/clean-42206052/bin/basalt-bench",
+    "bench_sha256": "442555783325aaff5f70635a863286cbc6af3adfcf845be16e9b98da19dbe976",
+    "build_command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=nvcc -DCMAKE_CUDA_ARCHITECTURES=120 && cmake --build build -j 32 --target basalt basalt-bench",
+    "compiler": "gcc 14.2.0",
+    "cuda": "13.3",
+    "basalt_version_output": "v0.11.0 (42206052f0f55cbbf46b0a6ab837b74856c967f6)"
+  },
+  "candidate": {
+    "commit": "569bd7bf5d940d1c2b679fffaaccd40f1fab69d2",
+    "short": "569bd7bf5d",
+    "clean": true,
+    "version": "0.11.0",
+    "binary": "/opt/basalt/clean-569bd7bf/bin/basalt",
+    "binary_sha256": "51c0555ffc056bed4dcd3b621e0d98564e5f0b8c722793f5a45c5719c5e90ef2",
+    "bench_binary": "/opt/basalt/clean-569bd7bf/bin/basalt-bench",
+    "bench_sha256": "c72f6cd4095b8a88a07880c98e57a9b3d9261aff810f012e10ed8353d715829d",
+    "build_command": "cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_CUDA_COMPILER=nvcc -DCMAKE_CUDA_ARCHITECTURES=120 && cmake --build build -j 32 --target basalt basalt-bench",
+    "compiler": "gcc 14.2.0",
+    "cuda": "13.3",
+    "basalt_version_output": "v0.11.0 (569bd7bf5d940d1c2b679fffaaccd40f1fab69d2)"
+  }
+}
